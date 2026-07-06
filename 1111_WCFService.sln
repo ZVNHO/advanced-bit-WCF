@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.34928.147
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "1111_WCFService", "1111_WCFService\1111_WCFService.csproj", "{CA35ACA9-2694-47F5-8604-BA67D2E7E818}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CA35ACA9-2694-47F5-8604-BA67D2E7E818}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA35ACA9-2694-47F5-8604-BA67D2E7E818}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA35ACA9-2694-47F5-8604-BA67D2E7E818}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA35ACA9-2694-47F5-8604-BA67D2E7E818}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {08382A69-83D4-41A5-8B12-7D382013BAE0}
+	EndGlobalSection
+EndGlobal
